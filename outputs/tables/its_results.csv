@@ -1,0 +1,16 @@
+series,test,break,sample,n_months,pre_trend_pct_per_year,level_jump_pct,level_p,slope_change_pct_per_year,slope_p,r2,break2,level_jump2_pct,level2_p,slope_change2_pct_per_year,slope2_p
+constr_mfg_saar,Main: CHIPS Act (Sep 2022),2022-09,2015-01 to 2025-12,132,-2.0,64.6,0.0332,2.3,0.5889,0.944,,,,,
+constr_mfg_saar,"Placebo: Aug 2020, pre-CHIPS data only",2020-08,2015-01 to 2022-07,91,-8.0,-3.2,0.4576,35.6,0.0,0.807,,,,,
+constr_mfg_saar,Alternative: Jan 2021 authorization,2021-01,2015-01 to 2025-12,132,-14.2,41.1,0.0017,10.4,0.0422,0.965,,,,,
+constr_mfg_saar,Lagged 12 months: Sep 2023,2023-09,2015-01 to 2025-12,132,-4.1,23.6,0.234,-8.4,0.0425,0.922,,,,,
+constr_mfg_saar,Second break: mid-2025 policy shift (data through 2026),2022-09,2015-01 to 2026-09,141,-0.5,63.5,0.023,10.1,0.0231,0.955,2025-07,-17.1,0.0088,-30.7,0.0
+ip_semis,Main: CHIPS Act (Sep 2022),2022-09,2015-01 to 2025-12,132,6.8,-8.0,0.0016,-0.9,0.082,0.98,,,,,
+ip_semis,"Placebo: Aug 2020, pre-CHIPS data only",2020-08,2015-01 to 2022-07,91,7.5,2.3,0.2015,-4.9,0.0,0.962,,,,,
+ip_semis,Alternative: Jan 2021 authorization,2021-01,2015-01 to 2025-12,132,8.9,-4.2,0.0227,-1.9,0.0113,0.981,,,,,
+ip_semis,Lagged 12 months: Sep 2023,2023-09,2015-01 to 2025-12,132,7.4,-2.1,0.3305,0.1,0.7501,0.975,,,,,
+ip_semis,Second break: mid-2025 policy shift (data through 2026),2022-09,2015-01 to 2026-09,141,6.7,-8.1,0.0012,-1.5,0.0201,0.983,2025-07,1.5,0.0528,2.7,0.0034
+jobs_semis,Main: CHIPS Act (Sep 2022),2022-09,2015-01 to 2025-12,132,-0.2,3.8,0.0241,-2.9,0.0,0.847,,,,,
+jobs_semis,"Placebo: Aug 2020, pre-CHIPS data only",2020-08,2015-01 to 2022-07,91,-0.4,-1.9,0.0328,2.9,0.0,0.581,,,,,
+jobs_semis,Alternative: Jan 2021 authorization,2021-01,2015-01 to 2025-12,132,-1.2,4.6,0.0076,-2.0,0.0039,0.767,,,,,
+jobs_semis,Lagged 12 months: Sep 2023,2023-09,2015-01 to 2025-12,132,-0.2,-0.4,0.7098,-3.4,0.0,0.824,,,,,
+jobs_semis,Second break: mid-2025 policy shift (data through 2026),2022-09,2015-01 to 2026-09,141,-0.1,3.6,0.0196,-2.4,0.0,0.861,2025-07,-2.4,0.0009,0.5,0.1905

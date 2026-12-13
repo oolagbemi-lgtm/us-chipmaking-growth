@@ -1,0 +1,7 @@
+company,project,state,chips_award_musd,original_production_year,current_expected_production_year,delay_announced,status_note,source,delay_years
+TSMC,Arizona Fab 1,AZ,11565.0,2024,2025,Jul 2023,First fab delayed from 2024 to 2025,CRS R49031 (July 14 2026),1
+TSMC,Arizona Fab 2,AZ,,2026,2027,Jan 2024,Delayed at least a year; later reported accelerated to 2027,CRS R49031 (July 14 2026),1
+Samsung,Taylor,TX,4745.0,2024,2025,Dec 2023,Production delayed from 2024 to 2025,CRS R49031 (July 14 2026),1
+Intel,Ohio One (New Albany),OH,7865.0,2026,2030,Feb 2025,Opening delayed from 2026 to 2030; construction continuing June 2026,CRS R49031 (July 14 2026),4
+Micron,Clay,NY,6440.0,2028,2030,Nov 2025,Opening delayed from 2028 to Q3 2030; construction started Jan 2026,CRS R49031 (July 14 2026),2
+Amkor,Peoria (packaging),AZ,407.0,2027,2028,,Start of production moved from 2027 to 2028; site relocated,CRS R49031 (July 14 2026),1

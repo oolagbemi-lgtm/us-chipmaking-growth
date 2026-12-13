@@ -1,0 +1,25 @@
+date,company,text,hand_label,keyword_label,year
+2023-07-20,TSMC,TSMC pushes back the start of production at its first Arizona fab from 2024 to 2025,delay,delay,2023
+2023-12-15,Samsung,Samsung moves Taylor Texas chip production target from 2024 to 2025,delay,delay,2023
+2024-01-18,TSMC,TSMC says its second Arizona fab will start operating at least a year later than planned,delay,delay,2024
+2024-02-19,GlobalFoundries,Commerce Department signs preliminary memorandum of terms for up to $1.5 billion with GlobalFoundries,award,award,2024
+2024-03-20,Intel,Intel receives preliminary terms for up to $8.5 billion in CHIPS Act direct funding,award,award,2024
+2024-04-08,TSMC,Commerce announces preliminary terms of up to $6.6 billion for TSMC Arizona,award,award,2024
+2024-04-15,Samsung,Samsung reaches preliminary agreement for up to $6.4 billion in CHIPS incentives for Texas,award,award,2024
+2024-04-25,Micron,Micron signs preliminary terms for CHIPS funding for New York and Idaho memory fabs,award,award,2024
+2024-11-15,TSMC,TSMC Arizona finalizes its CHIPS Act award with the Commerce Department,award,award,2024
+2024-11-26,Intel,Intel and Commerce finalize a CHIPS award of up to $7.865 billion,award,award,2024
+2024-12-10,Micron,Micron finalizes CHIPS Act award of up to $6.165 billion,award,award,2024
+2024-12-20,Samsung,Samsung finalizes a reduced CHIPS award of up to $4.745 billion,award,award,2024
+2024-12-20,Texas Instruments,Texas Instruments finalizes CHIPS award of up to $1.6 billion,award,award,2024
+2024-12-20,Amkor,Amkor finalizes CHIPS award for its Arizona advanced packaging plant,award,award,2024
+2025-02-28,Intel,Intel delays opening of its Ohio One fab from 2026 to 2030,delay,delay,2025
+2025-06-12,Micron,Commerce raises Micron's CHIPS award to $6.44 billion,award,award,2025
+2025-08-22,Intel,Intel CHIPS grants are converted into a roughly 10% government equity stake,award,award,2025
+2025-11-15,Micron,Micron now expects its first Clay New York fab to open in 2030 instead of 2028,delay,delay,2025
+2025-12-15,TSMC,Reports say TSMC is accelerating its second Arizona fab to begin production in 2027,progress,progress,2025
+2026-01-15,Micron,Micron starts construction on its Clay New York megafab,progress,progress,2026
+2026-06-15,Intel,Construction continues at Intel's Ohio site ahead of planned 2030 production,progress,progress,2026
+2025-01-15,TSMC,TSMC Arizona's first fab begins volume production of advanced chips,progress,progress,2025
+2024-08-16,Texas Instruments,Texas Instruments receives preliminary memorandum of terms for Texas and Utah fabs,award,award,2024
+2025-03-01,Amkor,Amkor moves its Arizona packaging plant to a new site and pushes production to 2028,delay,delay,2025

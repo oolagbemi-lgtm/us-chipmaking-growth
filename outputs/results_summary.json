@@ -1,0 +1,120 @@
+{
+  "data_through": "Oct 2026",
+  "construction_annual_busd": {
+    "2015": 83.1,
+    "2016": 79.6,
+    "2017": 70.7,
+    "2018": 72.5,
+    "2019": 81.0,
+    "2020": 75.4,
+    "2021": 82.0,
+    "2022": 125.0,
+    "2023": 202.5,
+    "2024": 244.3,
+    "2025": 215.0,
+    "2026": 144.9
+  },
+  "construction_ytd": {
+    "through": "Oct 2026",
+    "ytd_busd": 144.9,
+    "prior_ytd_busd": 183.4,
+    "change_pct": -21.0
+  },
+  "cagr_before_after": [
+    {
+      "series": "Manufacturing construction ($)",
+      "avg_2015": 83228.1,
+      "avg_2021": 81948.5,
+      "avg_2025": 215364.8,
+      "cagr_2015_2021_pct": -0.3,
+      "cagr_2021_2025_pct": 27.3
+    },
+    {
+      "series": "Chip production index",
+      "avg_2015": 62.0,
+      "avg_2021": 92.3,
+      "avg_2025": 118.2,
+      "cagr_2015_2021_pct": 6.9,
+      "cagr_2021_2025_pct": 6.4
+    },
+    {
+      "series": "Chip and component jobs",
+      "avg_2015": 369.7,
+      "avg_2021": 369.6,
+      "avg_2025": 378.6,
+      "cagr_2015_2021_pct": -0.0,
+      "cagr_2021_2025_pct": 0.6
+    }
+  ],
+  "its_main": {
+    "constr_mfg_saar": {
+      "level_jump_pct": 64.6,
+      "level_p": 0.0332,
+      "slope_change_pct_per_year": 2.3,
+      "slope_p": 0.5889,
+      "pre_trend_pct_per_year": -2.0,
+      "r2": 0.944
+    },
+    "ip_semis": {
+      "level_jump_pct": -8.0,
+      "level_p": 0.0016,
+      "slope_change_pct_per_year": -0.9,
+      "slope_p": 0.082,
+      "pre_trend_pct_per_year": 6.8,
+      "r2": 0.98
+    },
+    "jobs_semis": {
+      "level_jump_pct": 3.8,
+      "level_p": 0.0241,
+      "slope_change_pct_per_year": -2.9,
+      "slope_p": 0.0,
+      "pre_trend_pct_per_year": -0.2,
+      "r2": 0.847
+    }
+  },
+  "project_delays": {
+    "n_projects": 6,
+    "n_delayed": 6,
+    "mean_delay_years": 1.67,
+    "max_delay": "Intel Ohio One (New Albany): 4 years"
+  },
+  "share_scenarios_2030": {
+    "year": 2030.0,
+    "A_recent_pace": 8.54,
+    "B_announced_projects": 11.24,
+    "C_announced_with_delays": 9.34
+  },
+  "share_assumptions": {
+    "americas_share_2025_pct": 9.5,
+    "A_growth_us_world_pct": [
+      5.0,
+      7.3
+    ],
+    "B_growth_us_world_pct": [
+      11.7,
+      8.0
+    ],
+    "C_delay_years": 1.67
+  },
+  "forecast": {
+    "holdout": "Jan 2023 - Dec 2025 (trained on Jan 2015 - Dec 2022)",
+    "mape_pct": {
+      "ARIMA(1,1,1) with drift": 1.6,
+      "Log-linear trend": 2.9
+    },
+    "best_model": "ARIMA(1,1,1) with drift",
+    "latest": "Oct 2026: 136.3",
+    "forecast_dec_2030": 178.0,
+    "forecast_dec_2030_95ci": [
+      147.3,
+      215.1
+    ]
+  },
+  "news_classifier": {
+    "keyword": {
+      "accuracy": 1.0,
+      "kappa": 1.0
+    },
+    "llm": "skipped (set ANTHROPIC_API_KEY to enable)"
+  }
+}
